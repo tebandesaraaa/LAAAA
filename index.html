@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cositería | Detalles hechos con amor</title>
+    <meta name="description" content="Tienda online de peluches, pijamas, mugs y regalos personalizados en Colombia. Detalles hechos con amor con la mejor estética kawaii premium.">
+    <meta name="keywords" content="regalos personalizados, peluches, pijamas, mugs, la cositeria, kawaii, detalles amor">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="progress-container">
+    <div class="progress-bar" id="myBar"></div>
+</div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand">
+                <img src="../la cositeria/imagenes/nuevologo.jpg" alt="Logo La Cositería" class="logo-img">
+                <div class="brand-text">
+                    <h1>La Cositería</h1>
+                    <span>Detalles hechos <span class="resaltado-amor">con amor</span></span>
+                </div>
+            </div>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#destacados" class="nav-link">Destacados</a>
+                <a href="#nosotros" class="nav-link">Quiénes Somos</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+
+                <div class="dropdown">
+        <a href="productos.html?cat=all" class="nav-link dropdown-toggle">
+            Tienda <i class="fas fa-chevron-down" style="font-size: 0.7rem; margin-left: 2px;"></i>
+        </a>
+        <div class="dropdown-menu">
+            <a href="productos.html?cat=peluches" class="dropdown-item">🧸 Peluches</a>
+            <a href="productos.html?cat=pijamas" class="dropdown-item">🛌 Pijamas</a>
+            <a href="productos.html?cat=mugs" class="dropdown-item">☕ Mugs</a>
+            <a href="productos.html?cat=otros" class="dropdown-item">✨ Otros</a>
+        </div>
+    </div>
+            </nav>
+
+            <div class="header-actions">
+                <button id="theme-toggle" aria-label="Cambiar modo de color" class="action-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="cart-toggle" aria-label="Ver carrito" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button id="menu-toggle" aria-label="Abrir menú" class="action-btn mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content scroll-reveal">
+                <span class="hero-subtitle">Tienda de regalos</span>
+                <h2 class="hero-title">Encuentra el detalle perfecto para esa persona especial</h2>
+                <p class="hero-description">Creamos momentos mágicos a través de peluches suaves, pijamas encantadoras y detalles únicos personalizados con todo el corazón.</p>
+                <div class="hero-actions-btns">
+                    <a href="#destacados" class="btn btn-primary">Comprar ahora</a>
+                    <a href="#nosotros" class="btn btn-secondary">Conocenos</a>
+                </div>
+            </div>
+            <div class="hero-image scroll-reveal">
+                <img src="../la cositeria/imagenes/ventana.jpeg" alt="Regalos Kawaii Premium">
+            </div>
+        </div>
+    </section>
+
+
+    <section id="destacados" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Productos Destacados</h2>
+            <p class="section-subtitle">Nuestras piezas más amadas y solicitadas</p>
+            
+            <div class="products-grid">
+                <div class="product-card scroll-reveal">
+                    <div class="product-img-container">
+                        <img src="../la cositeria/imagenes/Lotso1 .jpg.jpeg" alt="Oso de Peluche Premium">
+                        <span class="tag-destacado">Top Ventas</span>
+                    </div>
+                    <div class="product-thumbnails">
+            <img src=" imagenes/oso.png" alt="Vista 1" class="thumb-img active">
+            <img src=" imagenes/oso.png" alt="Vista 2" class="thumb-img">
+            <img src=" imagenes/oso.png" alt="Vista 3" class="thumb-img">
+        </div>
+                    <div class="product-info">
+                        <h3>Lotso acostado </h3>
+                        <p class="product-desc">Peluche ultra suave,el abraso más dulce...ahora en version dormilón.</p>
+                        <div class="product-meta">
+                            <span class="price">$100,000</span>
+                            <button class="btn-add-cart" data-id="d1" data-name="Lotso acostado" data-price="100000" data-img="../la cositeria/imagenes/Lotso1 .jpg.jpeg">
+                                <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card scroll-reveal">
+                    <div class="product-img-container">
+                        <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Pijama de Algodon">
+                        <span class="tag-destacado">Top Ventas</span>
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 1" class="thumb-img active">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 2" class="thumb-img">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 3" class="thumb-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pijama de Algodón</h3>
+                        <p class="product-desc">Pijama térmica de dos piezas, diseño delicado y textura premium.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                        <select class="product-size">
+                       <option value="S">S</option>
+                       <option value="M">M</option>
+                       <option value="L">L</option>
+                       <option value="XL">XL</option>
+                       </select>
+</div>
+                        <div class="product-meta">
+                            <span class="price">$76,000</span>
+                            <button class="btn-add-cart" data-id="d2" data-name="Pijama Nubes Algodón" data-price="76000" data-img="../la cositeria/imagenes/pijama.morada.jfif">
+                                <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card scroll-reveal">
+                <div class="product-img-container">
+                   <img src="../la cositeria/imagenes/yudi.jfif" alt="Zootopia" class="main-product-img">
+                </div>
+    <div class="product-thumbnails">
+        <img src="../la cositeria/imagenes/yudisola.jfif" alt="Vista 1" class="thumb-img active">
+        <img src="../la cositeria/imagenes/nick.jfif" alt="Vista 2" class="thumb-img">
+        <img src="../la cositeria/imagenes/yudi.jfif" alt="Vista 3" class="thumb-img">
+    </div>
+    <div class="product-info">
+        <h3>Personajes Zootopia</h3>
+        <p class="product-desc">Judy y Nick la mejor amistad ¡llévalos contigo!.</p>
+        <div class="product-meta">
+            <span class="price">$28,000</span>
+            <button class="btn-add-cart" data-id="d3" data-name="Zootopia" data-price="28000" data-img="../la cositeria/imagenes/nick.jfif">
+                <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+            </button>
+        </div>
+    </div>
+</div>
+            </div>
+            <div class="ver-mas-container">
+    <a href="productos.html?cat=all" class="btn-ver-mas">
+        Ver más productos <i class="fas fa-arrow-right"></i>
+    </a>
+</div>
+        </div>
+    </section>
+
+    
+
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Instantes La Cositería</h2>
+            <p class="section-subtitle">Un vistazo a la delicadeza de nuestro trabajo diario</p>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="../la cositeria/imagenes/estantes1.jpeg" alt="Detalle 1" class="lightbox-trigger"></div>
+                <div class="gallery-item"><img src="../la cositeria/imagenes/estante2.jpeg" alt="Detalle 2" class="lightbox-trigger"></div>
+                <div class="gallery-item"><img src="../la cositeria/imagenes/estante3.jpeg" alt="Detalle 3" class="lightbox-trigger"></div>
+                <div class="gallery-item"><img src="../la cositeria/imagenes/estante4.jpeg" alt="Detalle 4" class="lightbox-trigger"></div>
+                <div class="gallery-item"><img src="../la cositeria/imagenes/estante5.jpeg" alt="Detalle 4" class="lightbox-trigger"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="section-padding bg-alt">
+    <div class="container about-container">
+        
+        <!-- MITAD 1: HISTORIA DE LA COSITERÍA -->
+        <div class="about-content scroll-reveal">
+            <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Nuestra Historia</h2>
+            <p class="history-text">
+                <strong>La Cositería</strong> nació en Pasto como un sueño lleno de ilusión, con el deseo de transformar sentimientos en detalles únicos y memorables. Nos apasiona crear momentos mágicos a través de peluches ultra suaves, pijamas encantadoras y hermosas manualidades hechas a mano con dedicación y amor.
+            </p>
+            <p class="history-text">
+                Cada detalle que sale de nuestro taller lleva un pedacito de nuestro corazón, cuidando cada costura, cada empaque y cada color para asegurar una experiencia premium que transmita verdadera felicidad a quien lo recibe. ¡Gracias por dejarnos formar parte de tus fechas más especiales! 💕
+            </p>
+        </div>
+
+        <!-- MITAD 2: REDES SOCIALES VISUALES -->
+        <div class="about-social-box scroll-reveal">
+            <h2 class="section-title" style="text-align: left; margin-bottom: 20px;">Síguenos en Redes</h2>
+            <p class="social-subtitle-text">Descubre nuestro día a día, nuevos lanzamientos y muchos instantes llenos de ternura. ¡Únete a nuestra comunidad!</p>
+            
+            <div class="social-cards-grid">
+                <!-- Tarjeta Instagram -->
+                <a href="https://www.instagram.com/la_cositeria_enmipastico?igsh=ZW1sZHR5MXMxOHky" target="_blank" class="social-card instagram">
+                    <div class="social-card-icon"><i class="fab fa-instagram"></i></div>
+                    <div class="social-card-info">
+                        <h3>Instagram</h3>
+                        <span>@la_cositeria_enmipastico</span>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-go"></i>
+                </a>
+
+                <!-- Tarjeta TikTok -->
+                <a href="https://www.tiktok.com/@lacositeriapasto?_r=1&_t=ZS-97LMu5roNMu" target="_blank" class="social-card tiktok">
+                    <div class="social-card-icon"><i class="fab fa-tiktok"></i></div>
+                    <div class="social-card-info">
+                        <h3>TikTok</h3>
+                        <span>@lacositeriapasto</span>
+                    </div>
+                    <i class="fas fa-chevron-right arrow-go"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+ <section class="vitrina-card">
+        <div class="container">
+            <h2 class="section-title text-center" style="color: #5cd4e4;">Nuestros Últimos Peluches 🧸✨</h2>
+            <p class="section-subtitle text-center" style="color: #fda4af; margin-bottom: 40px;">
+                ¡Recién llegados a la vitrina! Los peluches más suaves, tiernos y adorables listos para sorprender a esa persona especial en Pasto.
+            </p>
+            
+            <div class="vitrina-accordion">
+                <div class="vitrina-card">
+                    <img src="../la cositeria/imagenes/estantes1.jpeg" alt="Peluche Dinosaurio">
+                </div>
+                <div class="vitrina-card">
+                    <img src="../la cositeria/imagenes/estante2.jpeg" alt="Peluche Cerdito">
+                </div>
+                <div class="vitrina-card">
+                    <img src="../la cositeria/imagenes/estante3.jpeg" alt="Peluche Stitch">
+                </div>
+                <div class="vitrina-card active">
+                    <img src="../la cositeria/imagenes/estante4.jpeg" alt="Peluche Abejita">
+                </div>
+                <div class="vitrina-card">
+                    <img src="../la cositeria/imagenes/estante5.jpeg" alt="Peluche Ovejita">
+                </div>
+                <div class="vitrina-card">
+                    <img src="../la cositeria/imagenes/Lotso1 .jpg.jpeg" alt="Peluche Lotso Fresa">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding qr-info-section">
+        <div class="container text-center">
+            <h2 class="section-title">¿Cómo realizas tu pago?</h2>
+            <div class="qr-steps-container">
+                <div class="qr-step"><div class="step-num">1</div><p>Envías tu pedido final por WhatsApp.</p></div>
+                <div class="qr-step"><div class="step-num">2</div><p>Te confirmamos stock y te enviamos el código QR.</p></div>
+                <div class="qr-step"><div class="step-num">3</div><p>Haces la transferencia de manera segura.</p></div>
+                <div class="qr-step"><div class="step-num">4</div><p>Envías el comprobante y agendamos tu entrega.</p></div>
+            </div>
+            <blockquote class="qr-notice">
+                <i class="fas fa-info-circle"></i> Los pagos se realizan de manera 100% segura después de confirmar tu pedido directamente en nuestra línea de atención.
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Realizan envíos? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Sí, realizamos envíos nacionales seguros a toda Colombia, y entregas personalizadas en la zona urbana con tarifas especiales.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Qué métodos de pago aceptan? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Aceptamos transferencias bancarias directas mediante código QR (Nequi, Daviplata, Bancolombia) que te facilitamos al procesar el pedido.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">¿Cuánto tarda un pedido? <i class="fas fa-chevron-down"></i></button>
+                    <div class="accordion-content">
+                        <p>Los productos estándar se despachan en 24 horas. Los regalos y detalles personalizados requieren de 2 a 3 días hábiles para su diseño y confección.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    
+
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-col">
+
+                <h3> La Cositería</h3>
+
+                <p>La tienda de regalos más top en Pasto. Llenando de amor, ternura y magia cada uno de tus detalles especiales.</p>
+
+                <div class="social-icons" style="margin-top: 15px;">
+
+                    <a href="https://www.instagram.com/la_cositeria_enmipastico" target="_blank" style="color: var(--primary); font-size: 2rem;"><i class="fa-brands fa-instagram"></i></a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Contacto </h3>
+
+                <ul class="contact-list">
+
+                    <li><i class="fa-solid fa-location-dot"></i> Calle 17 No. 26 - 52, Centro</li>
+
+                    <li><i class="fa-solid fa-city"></i> San Juan de Pasto, Nariño</li>
+
+                    <li><i class="fa-solid fa-phone"></i>  319 7724795</li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-col">
+
+                <h3>Medios de Pago Soportados</h3>
+
+                <p style="font-size: 0.9rem; margin-bottom: 15px; color: #130405;">Paga de forma segura mediante transferencia directa al confirmar tu pedido por WhatsApp:</p>
+
+                <div class="payment-badges">
+
+                    <span class="badge-pay">Nequi</span>
+
+                    <span class="badge-pay">Daviplata</span>
+
+                    <span class="badge-pay">Efectivo</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 La Cositería Gift Shop. Todos los derechos reservados. Hecho con ❤️ en Pasto.</p>
+
+        </div>
+
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-panel-header">
+        <h3>Tu Carrito 🧸</h3>
+        <button id="cart-close" style="background:none; border:none; font-size:1.2rem; cursor:pointer; color:#7A7A7A;">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <!-- Aquí es donde el JavaScript dibuja tus peluches o pijamas agregados -->
+    <div class="cart-items-container" id="cartItemsContainer">
+        <!-- El mensaje de 'carrito vacío' se meterá aquí automáticamente -->
+    </div>
+
+     <div class="cart-packaging-option" style="margin: 15px 0; padding: 12px; background: rgba(255, 133, 178, 0.05); border-radius: 12px; border: 1px dashed #FF85B2;">
+    <label style="display: flex; align-items: center; cursor: pointer; gap: 10px; font-size: 0.95rem; color: #333;">
+        <input type="checkbox" id="chk-gift-packaging" style="accent-color: #FF85B2; width: 18px; height: 18px;">
+        <span>✨ ¿Lo quieres con empaque de regalo? 💕</span>
+    </label>
+        </div>
+
+    <div class="cart-panel-footer">
+        <div class="cart-summary">
+            <span>Total:</span>
+            <span id="cartTotalValue">$0</span>
+        </div>
+        <button id="btn-checkout-start" class="btn-add-cart" style="width:100%; padding:12px; border-radius:8px; background-color:#FF85B2; color:white; border:none; font-weight:600; cursor:pointer;" disabled>
+            Confirmar Pedido (WhatsApp)
+        </button>
+    </div>
+</div>
+
+    <div class="modal-overlay" id="checkoutModalOverlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Datos de Entrega</h3>
+                <button id="checkout-close" class="action-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="whatsappOrderForm" class="modal-form">
+                <div class="form-group">
+                    <label for="order-name">Nombre Completo *</label>
+                    <input type="text" id="order-name" required placeholder="Ej: Sara Gómez">
+                </div>
+                <div class="form-group">
+                    <label for="order-phone">Número de WhatsApp *</label>
+                    <input type="tel" id="order-phone" required placeholder="Ej: 3001234567">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="order-city">Ciudad *</label>
+                        <input type="text" id="order-city" required placeholder="Ej: Pasto">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-neighborhood">Barrio *</label>
+                        <input type="text" id="order-neighborhood" required placeholder="Ej: Las Mercedes">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="order-address">Dirección de Residencia *</label>
+                    <input type="text" id="order-address" required placeholder="Ej: Calle 15 # 24-12">
+                </div>
+                <div class="form-group">
+                    <label for="order-method">Método de entrega preferido</label>
+                    <select id="order-method">
+                        <option value="Domicilio Local">Domicilio Local (Pasto)</option>
+                        <option value="Envío Nacional">Envío Nacional Seguro</option>
+                        <option value="Recogida en Tienda">Recojo Directo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="order-obs">Observaciones Especiales (Opcional)</label>
+                    <textarea id="order-obs" rows="2" placeholder="Notas de personalización, colores preferidos..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="fab fa-whatsapp"></i> Generar Pedido en WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="lightbox" id="globalLightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
+    <a href="https://wa.me/573001234567?text=Hola,%20estoy%20interesado%20en%20los%20productos%20de%20La%20Cositería." class="whatsapp-floating" target="_blank" rel="noopener" aria-label="Contacto por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

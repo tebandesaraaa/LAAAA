@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo | La Cositería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalogo-page">
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="brand" style="text-decoration: none;">
+                     <img src="../la cositeria/imagenes/nuevologo.jpg" alt="Logo La Cositería" class="logo-img">
+                <div class="brand-text">
+                    <h1>La Cositería</h1>
+                    <span>Detalles hechos <span class="resaltado-amor">con amor</span></span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#inicio" class="nav-link">Inicio</a>
+                <a href="productos.html?cat=all" class="nav-link" id="link-all">Todos los Productos</a>
+                <a href="productos.html?cat=peluches" class="nav-link" id="link-peluches">Peluches</a>
+                <a href="productos.html?cat=pijamas" class="nav-link" id="link-pijamas">Pijamas</a>
+                <a href="productos.html?cat=mugs" class="nav-link" id="link-mugs">Mugs</a>
+                <a href="index.html#nosotros" class="nav-link">Quiénes Somos</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="cart-toggle" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button id="theme-toggle" class="action-btn">
+    <i class="fas fa-moon"></i>
+</button>
+<button id="menu-toggle" class="action-btn">
+    <i class="fas fa-bars"></i>
+</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding" style="margin-top: 100px;">
+        <h2 class="section-title" id="catalogo-title">Nuestro Catálogo Completo</h2>
+        <p class="section-subtitle">Explora todos nuestros hermosos detalles disponibles</p>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="peluches">Peluches</button>
+            <button class="filter-btn" data-filter="pijamas">Pijamas</button>
+            <button class="filter-btn" data-filter="mugs">Otros</button>
+        </div>
+
+        <div class="products-grid">
+            
+            <div class="product-card catalog-item" data-category="peluches">
+                <div class="product-img-container">
+                        <img src="../la cositeria/imagenes/Lotso1 .jpg.jpeg" alt="Oso de Peluche Premium">
+                        <span class="tag-destacado">Top Ventas</span>
+                    </div>
+                    <div class="product-thumbnails">
+            <img src="imagenes/oso.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/oso.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/oso.png" alt="Vista 3" class="thumb-img">
+        </div>
+                <div class="product-info">
+                    <h3>Lotso acostado</h3>
+                    <p class="product-desc">Peluche ultra suave,el abrazo más dulce...Ahora en versió dormilón.</p>
+                    <div class="product-meta">
+                        <span class="price">$100,000</span>
+                       <button
+                       class="btn-add-cart"
+                       data-id="p1"
+                       data-name="Lotso acostado"
+                       data-price="100000"
+                     data-img="../la cositeria/imagenes/Lotso1 .jpg.jpeg">
+                     <i class="fas fa-plus"></i>
+                       </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Pijama de Algodon">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 1" class="thumb-img active">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 2" class="thumb-img">
+            <img src="../la cositeria/imagenes/pijama.morada.jfif" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de Algodón</h3>
+                        <p class="product-desc">Pijama térmica de dos piezas, diseño delicado y textura premium.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="S">S</option>
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$76,000</span>
+                            <button class="btn-add-cart" data-id="p2" data-name="Pijama Nubes Algodón" data-price="76000" data-img="../la cositeria/imagenes/pijama.morada.jfif">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="peluches">
+                
+                    <div class="product-img-container">
+                        <img src="../la cositeria/imagenes/yudi.jfif" alt="Zootopia">
+                    </div>
+
+
+                    <div class="product-thumbnails">
+            <img src="../la cositeria/imagenes/yudisola.jfif" alt="Vista 1" class="thumb-img active">
+            <img src="../la cositeria/imagenes/nick.jfif" alt="Vista 2" class="thumb-img">
+            <img src="../la cositeria/imagenes/yudi.jfif" alt="Vista 2" class="thumb-img">
+            
+                    </div>
+                    <div class="product-info">
+                        <h3>Personajes Zootopia</h3>
+                        <p class="product-desc">Judy y Nick la mejor amistad ¡llevalos contigo!.</p>
+                        <div class="product-meta">
+                            <span class="price">$28,000</span>
+                            <button class="btn-add-cart" data-id="d3" data-name="Zootopia" data-price="28000" data-img="../la cositeria/imagenes/nick.jfif">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+    </main>
+     <div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-panel-header">
+        <h3>Tu Carrito 🧸</h3>
+        <button id="cart-close" style="background:none; border:none; font-size:1.2rem; cursor:pointer; color:#7A7A7A;">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <!-- Aquí es donde el JavaScript dibuja tus peluches o pijamas agregados -->
+    <div class="cart-items-container" id="cartItemsContainer">
+        <!-- El mensaje de 'carrito vacío' se meterá aquí automáticamente -->
+    </div>
+<div class="cart-panel-footer">
+        <div class="cart-summary">
+            <span>Total:</span>
+            <span id="cartTotalValue">$0</span>
+        </div>
+        <button id="btn-checkout-start" class="btn-add-cart" style="width:100%; padding:12px; border-radius:8px; background-color:#FF85B2; color:white; border:none; font-weight:600; cursor:pointer;" disabled>
+            Confirmar Pedido (WhatsApp)
+        </button>
+    </div>
+</div>
+
+    <div class="modal-overlay" id="checkoutModalOverlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Datos de Entrega</h3>
+                <button id="checkout-close" class="action-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="whatsappOrderForm" class="modal-form">
+                <div class="form-group">
+                    <label for="order-name">Nombre Completo *</label>
+                    <input type="text" id="order-name" required placeholder="Ej: Sara Gómez">
+                </div>
+                <div class="form-group">
+                    <label for="order-phone">Número de WhatsApp *</label>
+                    <input type="tel" id="order-phone" required placeholder="Ej: 3001234567">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="order-city">Ciudad *</label>
+                        <input type="text" id="order-city" required placeholder="Ej: Pasto">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-neighborhood">Barrio *</label>
+                        <input type="text" id="order-neighborhood" required placeholder="Ej: Las Mercedes">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="order-address">Dirección de Residencia *</label>
+                    <input type="text" id="order-address" required placeholder="Ej: Calle 15 # 24-12">
+                </div>
+                <div class="form-group">
+                    <label for="order-method">Método de entrega preferido</label>
+                    <select id="order-method">
+                        <option value="Domicilio Local">Domicilio Local (Pasto)</option>
+                        <option value="Envío Nacional">Envío Nacional Seguro</option>
+                        <option value="Recogida en Tienda">Recojo Directo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="order-obs">Observaciones Especiales (Opcional)</label>
+                    <textarea id="order-obs" rows="2" placeholder="Notas de personalización, colores preferidos..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="fab fa-whatsapp"></i> Generar Pedido en WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="lightbox" id="globalLightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
+    <a href="https://wa.me/573001234567?text=Hola,%20estoy%20interesado%20en%20los%20productos%20de%20La%20Cositería." class="whatsapp-floating" target="_blank" rel="noopener" aria-label="Contacto por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
